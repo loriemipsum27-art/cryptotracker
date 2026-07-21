@@ -1,0 +1,16 @@
+:root {
+  --color-primary: #ff4d4d;
+  --color-secondary: #00ff9d;
+
+  --color-background: #0d1117;
+  --color-surface: #161b22;
+
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #c9d1d9;
+
+  --radius-md: 12px;
+
+  --spacing-xs: 6px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+}

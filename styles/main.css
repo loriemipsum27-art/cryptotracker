@@ -1,0 +1,196 @@
+body {
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md); /* 🔥 cria respiro real */
+  padding: var(--spacing-md);
+  background: var(--color-background);
+  border-bottom: 1px solid #2e2e2e;
+
+  flex-wrap: wrap; /* 🔥 deixa quebrar bonito */
+}
+
+.header h1 {
+  flex-shrink: 0; /* 🔥 impede o logo de esmagar */
+  white-space: nowrap; /* 🔥 evita quebra feia do texto */
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+input {
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  min-width: 180px;
+}
+
+input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+/* BUTTON */
+button {
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button.active {
+  background: var(--color-secondary);
+  color: #000;
+}
+
+button:hover {
+  background: var(--color-secondary);
+  color: #000;
+}
+
+/* LOADING */
+#loading {
+  display: none;
+  text-align: center;
+  padding: 20px;
+  color: var(--color-text-secondary);
+}
+
+/* LISTA */
+.crypto-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+}
+
+
+/* CARD */
+.card {
+  width: 100%; 
+  background: var(--color-surface);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  position: relative;
+  overflow: visible;
+  transition: 0.2s;
+}
+
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* COIN INFO */
+.coin-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  flex: 1;
+  min-width: 0;
+}
+
+.coin-icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+/* NOME + TOOLTIP */
+.coin-name {
+  min-width: 0;
+  position: relative;
+  display: inline-block;
+}
+
+.coin-text {
+  display: block;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-text-primary);
+}
+
+/* TOOLTIP */
+.coin-name::after {
+  content: attr(data-full);
+  position: absolute;
+  bottom: 140%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  background: #000;
+  color: #fff;
+
+  padding: 6px 10px;
+  border-radius: 6px;
+
+  font-size: 12px;
+  white-space: nowrap;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.2s;
+
+  z-index: 999;
+}
+
+.coin-name:hover::after {
+  opacity: 1;
+}
+
+/* EMPTY STATE */
+.empty-state {
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--color-text-secondary);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 820px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+
+  .header h1 {
+    margin-bottom: 30px;
+  }
+
+  input {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .card {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+}

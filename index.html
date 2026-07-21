@@ -1,0 +1,29 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💰 Crypto Tracker</title>
+
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="header">
+    <h1>💰 Crypto Tracker</h1>
+    <div class="controls">
+      <button id="favoritesBtn" onclick="toggleFavoritesView()">⭐ Favoritos</button>
+      <button onclick="sortByPrice()">💰 Ordenar</button>
+      <input type="text" id="searchInput" placeholder="Buscar moeda...">
+    </div>
+  </header>
+
+  <div id="loading">Carregando...</div>
+
+  <!-- 🔥 SEMPRE ASSIM -->
+  <main>
+    <section id="cryptoList" class="crypto-container"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
