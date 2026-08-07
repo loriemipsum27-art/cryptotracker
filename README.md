@@ -96,7 +96,7 @@ Durante o desenvolvimento deste projeto foram aplicadas práticas importantes de
 
 ## 📸 Preview
 
-> Adicione aqui uma captura de tela ou GIF demonstrando a aplicação em funcionamento.
+> 
 
 ---
 
