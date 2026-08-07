@@ -52,13 +52,13 @@ Este projeto foi desenvolvido para consolidar conhecimentos em desenvolvimento F
 Clone o repositório:
 
 ```bash
-git clone https://github.com/loriemipsum27-art/crypto-tracker.git
+git clone https://github.com/loriemipsum27-art/cryptotracker.git
 ```
 
 Acesse a pasta do projeto:
 
 ```bash
-cd crypto-tracker
+cd cryptotracker
 ```
 
 Abra o projeto utilizando uma extensão como **Live Server** ou qualquer servidor HTTP local.
