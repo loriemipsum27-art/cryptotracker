@@ -52,7 +52,7 @@ Este projeto foi desenvolvido para consolidar conhecimentos em desenvolvimento F
 Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/crypto-tracker.git
+git clone https://github.com/loriemipsum27-art/crypto-tracker.git
 ```
 
 Acesse a pasta do projeto:
